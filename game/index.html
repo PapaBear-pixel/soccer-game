@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lagos Street Strikers — five-a-side street football</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0b1410; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; font-family: sans-serif; }
+  #wrap { width: min(960px, 100vw); }
+  canvas { display: block; width: 100%; height: auto; background: #12261a; }
+  p { color: #9aa5b1; text-align: center; font-size: 13px; margin: 8px 0 0; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="640"></canvas>
+  <p>Lagos Street Strikers — WASD move · Shift sprint · Space or click pass · J shoot · R restart</p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
